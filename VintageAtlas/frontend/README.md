@@ -15,19 +15,19 @@ A modern Vue.js-based frontend for the VintageAtlas mod.
 
 ### Prerequisites
 
-- Node.js v18+ (v20+ recommended)
-- npm or pnpm
+- Node.js 22 (see `.nvmrc` for the pinned version)
+- Yarn Classic 1.x
 
 ### Setup
 
 1. Install dependencies:
    ```
-   npm install
+   yarn install --frozen-lockfile
    ```
 
 2. Start development server:
    ```
-   npm run dev
+   yarn dev
    ```
 
 3. Open http://localhost:5173 in your browser
@@ -35,7 +35,7 @@ A modern Vue.js-based frontend for the VintageAtlas mod.
 ### Build for Production
 
 ```
-npm run build
+yarn build
 ```
 
 Built files will be placed in the `../html/dist` directory, which is served by the VintageAtlas mod's internal web server.
